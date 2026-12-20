@@ -1,52 +1,99 @@
-<h1 align="center">Hi there, I'm Arun 👋</h1>
+<h1 align="center">Hi there, I'm Arun Lakhara 👋</h1>
 
 <p align="center">
-  First-Year B.Tech CSE Student @ Manipal University Jaipur | Full-Stack Web Developer in the making
+  BCA Student @ Manipal University Jaipur | Full-Stack (MERN) Developer | Building real products end-to-end
+</p>
+
+<p align="center">
+  📍 Merta, Rajasthan, India &nbsp;|&nbsp; 📧 aklakhara189@gmail.com
 </p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 B.Tech Computer Science student at **Manipal University Jaipur** (Expected Graduation: June 2027)
-- 💻 Focused on becoming a **Full-Stack Web Developer**
-- 🌱 Currently strengthening my **Data Structures & Algorithms**
-- 🎯 Actively looking for **internships** and **fresher-level roles**
-- ⚡ Love building real-world, scalable projects
+- 🎓 BCA (Computer Science) student at **Manipal University Jaipur** (Jun 2025 – Jun 2028)
+- 💻 Hands-on with the **MERN stack** — React.js, Node.js, Express.js, MongoDB
+- 🧠 Comfortable with JavaScript, TypeScript, Python and C++
+- 🔧 Experience with REST APIs, JWT authentication, WebSockets, Docker, CI/CD and AWS
+- 🏆 Designed the system architecture for the **Flip the Switch** hackathon, ranked top among participating entries
+- 🌱 Currently strengthening **Data Structures & Algorithms** in C++
+- 🎯 Looking for an **SDE Internship** to learn from experienced engineers and ship real features
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages:** ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+**Languages**
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Frontend:** ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+**Frontend**
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 
-**Backend:** ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+**Backend**
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/-Express.js-000000?style=flat&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/-Flask-000000?style=flat&logo=flask&logoColor=white)
 
-**Databases:** ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+**Databases**
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Tools:** ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+**DevOps & Tools**
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+
+**Cloud**
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=google-cloud&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat&logo=microsoft-azure&logoColor=white)
+
+**AI / ML**
+![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat&logo=openai&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
 ---
 
 ### 📌 Featured Projects
 
-#### 🧩 LeetCode-Style Coding Platform
-A full-stack coding practice website with LeetCode-like UI/UX, backed by a system designed to scale to **50,000 users**.
-<!-- `🔗 Repo: [link]` -->
+#### 🎥 Face-Link — Real-Time Video Conferencing Platform
+Full-stack video conferencing app (React.js, Node.js, Express.js, MongoDB) with JWT auth and role-based access.
+- Peer-to-peer audio/video via **WebRTC** + Socket.IO signaling — sub-200ms latency, ~95% successful connection rate
+- 10+ RESTful APIs following MVC architecture; validation middleware
+- Responsive UI with React hooks + Bootstrap (90+ Lighthouse score); indexed MongoDB queries cut query time by ~50%
+`Tech: React.js · Node.js · Express.js · MongoDB · WebRTC · Socket.IO · JWT · REST APIs`
 
-#### 📚 Examini — EdTech Platform
-A platform built for Indian competitive exam aspirants, featuring test series, performance dashboards, score tracking, and a tiered pricing model.
-<!-- `🔗 Repo: [link]` -->
+#### 🧩 DevTrack — GitHub-Inspired Version Control Platform
+A GitHub-style version control system (MERN stack) with repositories, commits, branching, merging and conflict resolution.
+- Custom VCS engine: file diffing, commit DAG history, branch switching, fork/star functionality
+- JWT auth with role-based access for public/private repos; 15+ RESTful APIs with CRUD, pagination (~70% smaller payloads)
+- Normalized MongoDB schema + aggregation pipelines — cut stats load time by ~60%
+`Tech: React.js · Node.js · Express.js · MongoDB · JWT · REST APIs · Aggregation Pipelines`
 
-#### 🌐 Align — Social Media App
-A full-stack social media application built to showcase frontend and backend integration skills.
-<!-- `🔗 Repo: [link]` -->
+#### 🤖 PulseAI — AI Chatbot with OpenAI API
+Chatbot built on the OpenAI GPT API with prompt engineering and multi-turn context management.
+- Real-time token streaming via **Server-Sent Events (SSE)** — cut perceived latency by 60%
+- Node.js/Express backend with rate limiting, request throttling, modular middleware
+- Persistent MongoDB chat storage with multi-session retrieval and search
+`Tech: React.js · Node.js · Express.js · MongoDB · OpenAI API · SSE · Prompt Engineering`
 
-#### 🗂️ Version Control System
-A custom-built version control system project exploring core VCS concepts from the ground up.
-<!-- `🔗 Repo: [link]` -->
+#### 🏆 Flip the Switch Hackathon — AI Agent-Assisted Build
+Designed the end-to-end system architecture (client, backend APIs, data layer, AI agent integration) — ranked top among participating entries. Used an AI agent to accelerate boilerplate, debugging and docs, with manual review of every output.
+`Tech: System Design · AI Agents · Prompt Engineering · REST APIs`
 
 ---
 
@@ -57,11 +104,21 @@ A custom-built version control system project exploring core VCS concepts from t
 
 ---
 
-### 📫 Connect With Me
+### 🎓 Certifications
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+- Generative AI for Mobile App Developers — IBM (Coursera)
+- Python Data Structures — University of Michigan (Coursera)
+- Programming for Everyone (Getting Started with Python) — University of Michigan (Coursera)
+- IIT Certified UX Design Introduction — IIT Guwahati (Coursera)
+- Full Stack Web Development — Microsoft | Cloud Computing — Google | AI/ML — Google & Microsoft
 
 ---
 
-<p align="center"><i>Open to internship and fresher Full-Stack opportunities 🚀</i></p>
+### 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:aklakhara189@gmail.com)
+
+---
+
+<p align="center"><i>Open to SDE internship and fresher Full-Stack opportunities 🚀</i></p>
