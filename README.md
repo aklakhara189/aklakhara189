@@ -99,9 +99,22 @@ Designed the end-to-end system architecture (client, backend APIs, data layer, A
 
 ### 📊 GitHub Stats
 
-![Arun's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aklakhara189&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aklakhara189&layout=compact&theme=radical)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aklakhara189&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aklakhara189&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
+</p>
 
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aklakhara189&theme=tokyonight&hide_border=true&border_radius=12" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=aklakhara189&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=8" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aklakhara189&theme=tokyo-night&hide_border=true&area=true" />
+</p>
 
 ---
 
