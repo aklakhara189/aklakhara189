@@ -102,15 +102,6 @@ Designed the end-to-end system architecture (client, backend APIs, data layer, A
 ![Arun's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aklakhara189&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aklakhara189&layout=compact&theme=radical)
 
----
-
-### 🎓 Certifications
-
-- Generative AI for Mobile App Developers — IBM (Coursera)
-- Python Data Structures — University of Michigan (Coursera)
-- Programming for Everyone (Getting Started with Python) — University of Michigan (Coursera)
-- IIT Certified UX Design Introduction — IIT Guwahati (Coursera)
-- Full Stack Web Development — Microsoft | Cloud Computing — Google | AI/ML — Google & Microsoft
 
 ---
 
